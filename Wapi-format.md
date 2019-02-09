@@ -10,4 +10,4 @@ Les
 
 * Ajouter des metadata dans votre playbook
 * Définir `les extra vars`, ce qui permet la génération automatique d'un formulaire pour lancer le playbook
-* Définir des `configuration`. Voir [Wapi-format---configurations](https://github.com/vengaar/wapi/wiki/%5Bdevel%5D-Wapi-format---configurations#description)
+* Définir des `configuration`. Voir [Wapi-format -configurations](https://github.com/vengaar/wapi/wiki/%5Bdevel%5D-Wapi-format---configurations#description)
