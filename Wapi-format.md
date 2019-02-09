@@ -6,7 +6,7 @@ Le format `wapi` va vous permettre de rajouter des information a votre playbook 
 
 * Ajouter des metadata dans votre playbook
 * Définir `les extra vars`, ce qui permet la génération automatique d'un formulaire pour lancer le playbook
-* Définir des `configuration`. Voir [Wapi-format : configurations](https://github.com/vengaar/wapi/wiki/Wapi-format-:-configurations)
+* Définir des `configuration`. Voir [Wapi format : configurations](https://github.com/vengaar/wapi/wiki/Wapi-format-:-configurations)
 
 ## Où
 
