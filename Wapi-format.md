@@ -1,0 +1,1 @@
+Le format `wapi` va vous permettre de rajouter des information a votre playbook qui seront automatiquement interprété dans les pages wapi de vos playbooks. 
