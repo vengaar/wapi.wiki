@@ -1,0 +1,1 @@
+Les configurations sont des ensembles de valeurs prédéfini d'extra vars pour un playbook donné.
