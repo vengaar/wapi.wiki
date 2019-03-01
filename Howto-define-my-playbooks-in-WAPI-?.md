@@ -5,7 +5,7 @@ For example, for the company `dahu` with playbook under subversion
 
 ~~~
 sudo su - wapi
-mkdir -p dahu/{data,liftree}
+mkdir -p dahu/{data,wapi}
 cd dahu/data
 svn export https://.../playbooks
 # git clone ..
@@ -17,17 +17,20 @@ svn export https://.../playbooks
 
 ~~~
 sudo su - wapi
-touch dahu/liftree/liftree.conf
+touch dahu/wapi/liftree.conf
 ~~~
 
 with the yaml below as content of your `liftree.conf`.
 
 ~~~
+# Declare your data folder wuth you data as reachable.
 folders:
   - name: dahu playbooks
     path: ~/wapi/dahu/data/playbooks
     excludes:
       - .*.retry$
+# Indicate how indentify your playbooks as playbooks
+# Of course, you can update the regex according to your needs
 mappings:
   - path: "^.*/wapi/wapi/dahu/data/playbooks/\\w*.yml$"
     renderer: playbook
@@ -36,5 +39,5 @@ mappings:
 * Declare your liftree app to liftree.
 
 ~~~
-echo "name: /home/wapi/dahu/liftree" > /etc/liftree/conf.d/90-dahu.conf 
+echo "name: /home/wapi/dahu/wapi" > /etc/liftree/conf.d/90-dahu.conf 
 ~~~
