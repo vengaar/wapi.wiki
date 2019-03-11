@@ -34,3 +34,4 @@ ansible -m setup localhost
 ~~~
 
 In the WAPI search, type `localhost`. You must have a result for `ansisble_facts` category
+
