@@ -1,8 +1,6 @@
 
 **ONLY on devel branch**
 
-**The button update facts doesn't works because sw2 query in ansible-ws is not yet implement**
-
 ## Configuration Ansible
 
 By default wapi copy the default ansible configuration `/etc/ansible/ansible.cfg` in the home of user used by WAPI as ansible user configuration (`~/.ansible.cfg`)
@@ -12,7 +10,7 @@ By this way you can have dedicated ansible configuration for WAPI.
 During installation the WAPi user ansible.cfg is updated to enable json facts caching in `~/ansible-facts/`
 
 ~~~ini
-fact_caching_connection = ~/ansible_facts
+fact_caching_connection = ~/ansible-facts
 fact_caching = jsonfile
 ~~~
 
