@@ -1,6 +1,4 @@
 
-**ONLY on devel branch**
-
 ## Configuration Ansible
 
 By default wapi copy the default ansible configuration `/etc/ansible/ansible.cfg` in the home of user used by WAPI as ansible user configuration (`~/.ansible.cfg`)
@@ -33,3 +31,6 @@ ansible -m setup localhost
 
 In the WAPI search, type `localhost`. You must have a result for `ansisble_facts` category
 
+## Configure facts display
+
+Of course the templates don't display all ansible facts. Some choices have been done among all facts available. But you can configure some parts of the templates with the config file `/etc/wapi/facts.yml`
