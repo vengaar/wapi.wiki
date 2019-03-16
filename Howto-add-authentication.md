@@ -1,5 +1,5 @@
 
-You can add authentication on pages and/or WS.
+You can add authentication on wen pages and/or WS.
 
 In the both case you have to update the apache configuration to update the `Directory`section.
 
