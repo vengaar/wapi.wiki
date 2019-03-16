@@ -7,7 +7,7 @@ The procedure is the same, only the file and the `Directory` section change.
 
 If you want have your own script, see wsgi documentation 
 [https://modwsgi.readthedocs.io/en/develop/user-guides/access-control-mechanisms.html#apache-group-authorisation]()
-to use wsgi AuthBasicProvider
+to use `AuthBasicProvider wsgi`
 
 ## Add authentication on web interface with custom script
 
